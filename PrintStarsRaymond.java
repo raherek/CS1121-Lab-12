@@ -37,7 +37,7 @@ public class PrintStarsRaymond {
 
 
     public static void main(String[] args) {
-        PrintStars runner = new PrintStars();
+        PrintStarsRaymond runner = new PrintStarsRaymond();
         runner.print5Stars();
         runner.printStars(10);
     }
