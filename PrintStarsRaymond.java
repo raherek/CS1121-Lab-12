@@ -1,7 +1,7 @@
 /**
  * Provides methods to print a number of stars.
  */
-public class PrintStars {
+public class PrintStarsRaymond {
 
     /**
      * Prints 5 stars
